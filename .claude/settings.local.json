@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//mnt/c/Users/User/OneDrive/Desktop/NextSetup/**)"
+    ]
+  }
+}
